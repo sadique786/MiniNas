@@ -1,3 +1,4 @@
+const db = require("./database/db");
 require("dotenv").config();
 
 const path = require("path");
